@@ -8,7 +8,7 @@
 
 ## Prerequisites
 
-Targets `net8.0`, `netstandard2.1`, and `netstandard2.0`.
+Targets `net10.0`, `netstandard2.1`, and `netstandard2.0`. Projects on .NET 8 and 9 use the `netstandard2.1` build.
 
 ## Installation
 
