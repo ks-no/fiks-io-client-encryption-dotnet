@@ -25,8 +25,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="KS.Fiks.ASiC-E" Version="4.1.0" />
-      <PackageReference Include="KS.Fiks.Crypto" Version="3.1.0" />
+      <PackageReference Include="KS.Fiks.ASiC-E" Version="4.2.0" />
+      <PackageReference Include="KS.Fiks.Crypto" Version="3.2.0" />
     </ItemGroup>
 
     <ItemGroup>
