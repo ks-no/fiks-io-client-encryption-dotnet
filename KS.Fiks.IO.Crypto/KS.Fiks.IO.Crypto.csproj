@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <Title>KS Fiks IO Crypto</Title>
-        <VersionPrefix>1.3.1</VersionPrefix>
+        <VersionPrefix>1.4.0</VersionPrefix>
         <RootNamespace>KS.Fiks.IO.Crypto</RootNamespace>
         <PackageProjectUrl>https://github.com/ks-no/fiks-io-client-encryption-dotnet</PackageProjectUrl>
         <RepositoryUrl>https://github.com/ks-no/fiks-io-client-encryption-dotnet.git</RepositoryUrl>
@@ -14,7 +14,7 @@
         <Copyright>Ks-Kommunesektorens Organisasjon</Copyright>
         <LangVersion>latest</LangVersion>
         <Nullable>enable</Nullable>
-        <TargetFrameworks>net8.0;netstandard2.0;netstandard2.1;net10.0</TargetFrameworks>
+        <TargetFrameworks>netstandard2.0;netstandard2.1;net10.0</TargetFrameworks>
         <IncludeSymbols>true</IncludeSymbols>
         <SymbolPackageFormat>snupkg</SymbolPackageFormat>
         <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
